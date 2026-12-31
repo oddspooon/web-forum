@@ -10,7 +10,7 @@
         "dev": "concurrently --kill-others-on-fail \"npm run client\" \"npm run server\""
     },
     "author": "Brian Hyun",
-    "license": "ISC",
+    "license": "Apache-2.0",
     "dependencies": {
         "app-root-path": "^3.0.0",
         "bcrypt": "^5.0.0",
